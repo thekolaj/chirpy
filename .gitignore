@@ -1,3 +1,5 @@
 .idea/
 /out
+/chirpy
 *.log
+.env
