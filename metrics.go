@@ -24,9 +24,3 @@ func (cfg *apiConfig) handlerMetrics(w http.ResponseWriter, _ *http.Request) {
 </html>
 `, cfg.fileserverHits.Load())))
 }
-
-func (cfg *apiConfig) handlerReset(w http.ResponseWriter, _ *http.Request) {
-	cfg.fileserverHits.Store(0)
-	w.WriteHeader(http.StatusOK)
-	_, _ = w.Write([]byte("Hits reset to 0"))
-}
