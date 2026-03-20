@@ -7,7 +7,3 @@ RETURNING *;
 SELECT *
 FROM users
 WHERE email = $1;
-
--- name: GetUsers :many
-SELECT *
-FROM users;
